@@ -40,6 +40,16 @@ A collection of GenAI Resources (primarily open source/free) that I have used or
 4. Low-code/No-code
    - **Langflow**: https://github.com/langflow-ai/langflow
 
+### Agent frameworks and development tools
+
+- [Vercel Eve](https://github.com/vercel/eve) — Framework for building agents.
+- [Everything Claude Code](https://github.com/WorldFlowAI/everything-claude-code) — Claude Code agents, commands, skills, rules and hooks.
+- [Codebase Memory MCP](https://github.com/DeusData/codebase-memory-mcp) — Local code intelligence for developers and agents.
+
+### Coding agent references
+
+- [Jev Engineering for Coding Agents](https://jevforagents.com/media/Jev-Engineering-for-Coding-Agents.pdf) — Engineering reference for coding agents.
+
 ## Deployments
 1. **Langgraph:** https://www.langchain.com/blog/deep-agents-deploy-an-open-alternative-to-claude-managed-agents
   
@@ -60,6 +70,11 @@ A collection of GenAI Resources (primarily open source/free) that I have used or
 - **Universal Commerce Protocol (UCP)**:
    - https://ucp.dev
 
+### MCP skills extension
+
+- [SEP-2640: Skills Extension](https://modelcontextprotocol.org/seps/2640-skills-extension) — Proposal for exposing skills through MCP.
+- [SEP-2640 pull request](https://github.com/modelcontextprotocol/modelcontextprotocol/pull/2640) — Discussion and specification changes.
+
 ## Computer Use
    - **Anthropic Computer Use**: https://www.anthropic.com/news/developing-computer-use
    - **OpenAI Operator**: https://openai.com/index/introducing-operator/
@@ -72,6 +87,8 @@ A collection of GenAI Resources (primarily open source/free) that I have used or
   
 ## Observability
    - **Langfuse**: https://github.com/langfuse/langfuse
+
+- [LangSmith Engine](https://www.langchain.com/blog/introducing-langsmith-engine) — Uses agent traces to identify issues and propose improvements.
 
 ## Evals
    - **DeepEvals**: https://github.com/confident-ai/deepeval
@@ -137,11 +154,34 @@ A collection of GenAI Resources (primarily open source/free) that I have used or
    - https://www.freecodecamp.org/news/how-to-handle-small-context-window-limits-in-rag-systems/
    - **LLM-wiki:** https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f
      
+### Knowledge graphs and ontologies
+
+- [TrustGraph](https://trustgraph.ai) — Context graphs and ontologies for enterprise AI.
+- [NVIDIA Auto Ontology](https://github.com/NVIDIA/auto-ontology) — Builds semantic graph reasoning layers over data.
+- [mnem](https://github.com/Uranid/mnem) — Versioned agent knowledge with hybrid GraphRAG retrieval.
+- [Open Knowledge Format](https://github.com/open-knowledge-format/open-knowledge-format) — Format for portable knowledge.
+- [OKF Studio workflows](https://saschb2b.github.io/okf-studio/workflows/) — Reading workflows for OKF content.
+- [Knowledge Compiler](https://googlecloudplatform.github.io/knowledge-compiler/#live-demo) — Persistent memory and a 3D knowledge graph for coding agents.
+- [AWS Context](https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation) — Context graphs for agents working with business data.
+- [Knowledge layers webinar](https://events.langchain.com/on-demand/adb87df5-1bc4-4894-a213-d7025b73efe5) — LangChain session on giving agents domain expertise.
+- [The Year of the Graph](https://yearofthegraph.xyz) — Newsletter on graph systems, including the agentic AI graph stack.
+
+### Domain ontologies
+
+- [FIBO](https://github.com/edmcouncil/fibo) — Financial Industry Business Ontology.
+- [GoodRelations](https://www.w3.org/wiki/GoodRelations) — Vocabulary for describing commerce relationships.
+
 ## UI
    - **AG-UI**: https://github.com/ag-ui-protocol/ag-ui
    - **Agent Chat UI for Langgraph Agents**: https://github.com/langchain-ai/agent-chat-ui
    - **Deep Agent Chat UI for Langchain Deep Agents**: https://github.com/langchain-ai/deep-agents-ui
    - **Gradio**: Web Interface for ML models: https://www.gradio.app
+
+### Generative UI
+
+- [A2UI](https://github.com/a2ui-project/a2ui) — Framework for agents to stream layouts rendered by native UI components.
+- [TypeSafe generative UI demo](https://docs.typesafe.ai/demos/generative-ui) — Example using Jev.
+- [Open Design System Format](https://saschb2b.github.io/Open-Design-System-Format/#what) — Design system format for AI workflows.
 
 ## Techniques and Best Practices
 
@@ -189,14 +229,35 @@ A collection of GenAI Resources (primarily open source/free) that I have used or
       - **Open Knowledge Format:** https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing/
       - **Open Knowledge Format:** https://cloud.google.com/blog/products/data-analytics/introducing-the-google-cloud-knowledge-catalog
 
+### AI and vision platforms
+
+- [NVIDIA Agentic AI](https://www.nvidia.com/en-us/solutions/ai/agentic-ai/) — NVIDIA overview of agentic AI solutions.
+- [NVIDIA AI Blueprints](https://github.com/NVIDIA-AI-Blueprints) — Reference implementations for AI workflows.
+- [NVIDIA NIM object detection models](https://build.nvidia.com/models?filters=nimType%3Anim_type_preview&q=object+detection) — Model catalog filtered to object detection.
+- [MMDetection](https://github.com/open-mmlab/mmdetection) — Object detection toolbox and benchmark.
+- [World Labs](https://worldlabs.ai) — Spatial AI and world models.
+- [Sculta 3D](https://sculta3d.com) — 3D modeling for agents and developers.
+- [Blender Anything](https://github.com/TiElixir/blender-anything) — Agent skill for recreating a filmed space in Blender.
+
 ## Domain Agents
    - Finance
       - **LangAlpha**: Financial market analysis and supporting investment decisions: https://github.com/ginlix-ai/LangAlpha
      
+### Software architecture
+
+- [LikeC4](https://github.com/likec4/likec4) — Collaborative software architecture diagrams.
+- [ProLeap COBOL parser](https://github.com/uwol/proleap-cobol-parser) — ANTLR4 based COBOL parser for syntax and semantic graphs.
+
 ## Platforms
    - **DATAGEN**: https://github.com/starpig1129/DATAGEN
    - **Swarms.ai**: https://github.com/kyegomez/swarms
    - **LiteLLM**: AI Gateway to provide model access, fallbacks and spend tracking across 100+ LLMs. All in the OpenAI format. : https://www.litellm.ai
+
+### Agent discovery and operations
+
+- [AWS Agent Registry](https://aws.amazon.com/about-aws/whats-new/2026/08/aws-agent-registry-generally-available/) — Catalog for discovering agents, tools and skills.
+- [AgentRegistry](https://aregistry.ai) — Agent registry resource.
+- [AWS agent toolkit](https://github.com/aws/agent-toolkit-for-aws) — AWS skills, including workload cost estimation.
 
 ### Enterprise AI Platforms
 - **OpenAI Frontier**: https://openai.com/business/frontier/
@@ -207,3 +268,10 @@ A collection of GenAI Resources (primarily open source/free) that I have used or
    - https://cloud.google.com/transform/kpis-for-gen-ai-why-measuring-your-new-ai-is-essential-to-its-success
    - https://cloud.google.com/transform/the-kpis-that-actually-matter-for-production-ai-agents
      
+
+
+## Additional reading
+
+- [AI Agent Engineering articles](https://www.sarthakrastogi.com/articles) — Articles on building and evaluating agents.
+- [Owning the story and outsourcing visuals to AI](https://martinfowler.com/articles/never-send-slides/owning-the-story.html) — Using AI for presentation visuals.
+- [Fine-tuning an open model on our docs agent's traces](https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces) — Training and evaluation using production traces.
