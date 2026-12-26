@@ -91,7 +91,7 @@ A collection of GenAI resources, primarily open source or free.
 
 ### Execution environments
 
-- [Daytona (AGPL 3.0 license)](https://github.com/daytonaio/daytona/blob/main/LICENSE)
+- [Daytona (archived repository)](https://github.com/daytonaio/daytona)
 
 ### Deployment
 
