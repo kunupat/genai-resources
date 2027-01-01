@@ -171,6 +171,7 @@ A collection of GenAI resources, primarily open source or free.
 - [FIBO](https://github.com/edmcouncil/fibo) — Financial Industry Business Ontology.
 - [GoodRelations](https://www.w3.org/wiki/GoodRelations) — Vocabulary for describing commerce relationships.
 - [The Year of the Graph](https://yearofthegraph.xyz) — Newsletter on graph systems, including the agentic AI graph stack.
+- [Open Ontologies](https://github.com/fabio-rovai/open-ontologies) - Turns your documents into a knowledge graph your AI agent can trust.
 
 ### Knowledge formats and semantic layers
 
